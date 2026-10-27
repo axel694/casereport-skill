@@ -64,3 +64,8 @@ Format: **Problem** · orsak · lösning · status (införd i: skript / fallgrop
 - **Diagramunderlag saknas i rapporten** · slides hade diagram vars värden inte stod i texten · lägg bilaga med diagramunderlag (bilaga F) · införd i steg 9g.
 - **Stackade diagram** saknades i pptlib · lagt till `kind="stack"` · införd.
 - **TradingView-appen gavs bara läsbehörighet** (computer use tier read) · går inte att klicka eller skrolla · be användaren visa Forecast-sidan eller använd hens skärmbild; `app_screenshot` visar bara bilden, så spara filen från användarens bild · anteckning (steg 2c).
+
+## Utländsk emittent (Grab, 2026-10)
+- **Bolag med 20-F/6-K i stället för 10-K/10-Q/8-K** · edgar_fetch.py hittar bara companyfacts (IFRS), history_fetch.py fungerar inte · hämta 20-F och 6-K via submissions-JSON, pressmeddelandet ligger i bilagan (ex99) på filingens index.json, huvuddokumentet är bara ett omslag · bara anteckning (skript saknas).
+- **Justerad FCF definierades om mellan rapporter** (Q3 2024: 138 mot 149 ett år senare) · jämför alltid jämförelsetal i senaste rapporten, inte den ursprungliga · fallgrop.
+- **Kundinlåning i digitalbanker** ligger i bolagets 'net cash liquidity' · visa EV både på bolagets mått och med inlåningen avdragen från nettokassan (märk som min uppskattning).

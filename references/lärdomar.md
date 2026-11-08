@@ -66,6 +66,12 @@ Format: **Problem** · orsak · lösning · status (införd i: skript / fallgrop
 - **TradingView-appen gavs bara läsbehörighet** (computer use tier read) · går inte att klicka eller skrolla · be användaren visa Forecast-sidan eller använd hens skärmbild; `app_screenshot` visar bara bilden, så spara filen från användarens bild · anteckning (steg 2c).
 
 ## Utländsk emittent (Grab, 2026-10)
-- **Bolag med 20-F/6-K i stället för 10-K/10-Q/8-K** · edgar_fetch.py hittar bara companyfacts (IFRS), history_fetch.py fungerar inte · hämta 20-F och 6-K via submissions-JSON, pressmeddelandet ligger i bilagan (ex99) på filingens index.json, huvuddokumentet är bara ett omslag · bara anteckning (skript saknas).
+- **Bolag med 20-F/6-K i stället för 10-K/10-Q/8-K** (andra gången: Borr 2026-11) · edgar_fetch.py/history_fetch.py stöder inte formen · `scripts/fpi_fetch.py TICKER källor --years 9 --sixk 140` hämtar 20-F och alla ex99-bilagor ur 6-K (hoppar över XBRL-visarsidor R*.htm och avtal); årsserier via companyfacts (US GAAP-bolag har us-gaap-taggar) · införd i skript.
 - **Justerad FCF definierades om mellan rapporter** (Q3 2024: 138 mot 149 ett år senare) · jämför alltid jämförelsetal i senaste rapporten, inte den ursprungliga · fallgrop.
 - **Kundinlåning i digitalbanker** ligger i bolagets 'net cash liquidity' · visa EV både på bolagets mått och med inlåningen avdragen från nettokassan (märk som min uppskattning).
+
+## Borr Drilling (2026-11)
+- **6-K-tabeller spricker över rader** (varje cell på egen rad, minus som "(x | )") · HTML-konvertering · normalisera: slå ihop rader och kollapsa "|" innan regex; MD&A-tabellen ger kvartal + föregående kvartal · anteckning.
+- **EV per rigg högre än affärspriser** · kapitalintensiva bolag med tillgångar som byter ägare · jämför alltid EV per tillgång med årets transaktioner, inte bara med nybyggnadspris · anteckning (kandidat till fallgrop).
+- **Låg historisk beta för högt belånat bolag** (1,05 vid 70 % skuld) · kort/volatil serie · visa reverse DCF även vid WACC nära obligationsräntan + premie och skriv reservationen · anteckning.
+- **TradingView-skärmbild ej tagen** när användaren bad om bara dokumentet · tidsprioritering · använd daterade sekundära kursmål i 10a och skriv att bilden saknas · anteckning.

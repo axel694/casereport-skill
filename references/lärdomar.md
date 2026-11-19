@@ -75,3 +75,11 @@ Format: **Problem** · orsak · lösning · status (införd i: skript / fallgrop
 - **EV per rigg högre än affärspriser** · kapitalintensiva bolag med tillgångar som byter ägare · jämför alltid EV per tillgång med årets transaktioner, inte bara med nybyggnadspris · anteckning (kandidat till fallgrop).
 - **Låg historisk beta för högt belånat bolag** (1,05 vid 70 % skuld) · kort/volatil serie · visa reverse DCF även vid WACC nära obligationsräntan + premie och skriv reservationen · anteckning.
 - **TradingView-skärmbild ej tagen** när användaren bad om bara dokumentet · tidsprioritering · använd daterade sekundära kursmål i 10a och skriv att bilden saknas · anteckning.
+
+## Paketeringsbolag i investeringsvåg (2026-11)
+- **Reverse DCF skrev "ovan sökgränsen" fast kursen var rimlig** · `capex_pct_tillvaxt` sattes så högt att varje ny intäktsdollar förstörde värde, och lösaren antar att värdet stiger med tillväxten · kör grundfallet med historisk capex i procent av omsättningen och lägg nuvärdet av ett beslutat investeringsprogram (utöver normal nivå, efter stöd) till EV i en andra körning · anteckning (kandidat till skriptändring: varna när värdet faller med tillväxten).
+- **Kundförskott (kontraktsskulder) utanför nettoskulden** · kunder betalar i förväg för kapacitet och intäkten bokas senare utan kassa · visa EV och scenariovärden både med och utan avdrag för återstående förskott, och läs noten om hur de intäktsförs · fallgropar #41.
+- **Kvartalsutdrag föll på fjärdekvartalsrapporterna** · tabellen har andra kolumner (helår) · ankra regex på första raden med fyrsiffrig omsättning i stället för rubriken · anteckning.
+- **Insynsförsäljning dubbelräknades** · samma blockaffär anmäls av två personer i Form 4 · summera per affär (datum, antal, kurs), inte per anmälan · anteckning.
+- **Långsiktiga mål låg i en 8-K punkt 7.01 från en kapitalmarknadsdag, sju månader gammal** · steg 2 läser bara 8-K efter senaste 10-Q · lista alla 8-K de senaste tolv månaderna och läs bilagor till 7.01 · steg 2 (tillagt).
+- **Uppgifter om grundår och notering skrevs ur minnet** · stod inte i hämtade rapporter · fångat i egen kontroll: sök varje historikuppgift i 10-K innan den skrivs, annars skriv att den inte hämtats · anteckning.

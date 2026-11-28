@@ -83,3 +83,10 @@ Format: **Problem** · orsak · lösning · status (införd i: skript / fallgrop
 - **Insynsförsäljning dubbelräknades** · samma blockaffär anmäls av två personer i Form 4 · summera per affär (datum, antal, kurs), inte per anmälan · anteckning.
 - **Långsiktiga mål låg i en 8-K punkt 7.01 från en kapitalmarknadsdag, sju månader gammal** · steg 2 läser bara 8-K efter senaste 10-Q · lista alla 8-K de senaste tolv månaderna och läs bilagor till 7.01 · steg 2 (tillagt).
 - **Uppgifter om grundår och notering skrevs ur minnet** · stod inte i hämtade rapporter · fångat i egen kontroll: sök varje historikuppgift i 10-K innan den skrivs, annars skriv att den inte hämtats · anteckning.
+
+## Utrustningsbolag nära toppvinst, bara chattsvar (2026-11)
+- **Användaren ville bara ha svar i chatten** · svaret på steg 0-frågan var "inga dokument" · kör steg 1–6 och 9 som vanligt (källor, modell i `bygg/modell.py`, skriptad faktakontroll, faktabas), hoppa över 2c, 7 och 8, och skriv svaret i chatten i rapportens ordning · anteckning.
+- **Kommando i en zsh-variabel körs inte** (`C="python3 ctx.py"; $C fil`) · zsh delar inte upp variabler i ord · definiera en funktion `c(){ python3 …/ctx.py "$@"; }` · anteckning.
+- **Guidningen såg ut som tillväxt men var platt per vecka** · nästa räkenskapsår har 53 veckor och extraveckan ligger i första kvartalet; pressmeddelandet säger det inte · räkna dagar mellan räkenskapsårens slutdatum och sök "14 weeks" i 10-K för förra 53-veckorsåret · fallgropar #43.
+- **Trailing-multipeln hög och forward-multipeln låg samtidigt** · cykliskt bolag nära toppvinst · visa börsvärde/EBITDA vid varje räkenskapsårs slut i tio år (median och intervall) och äldre cykler ur XBRL (`SalesRevenueNet` före 2018) som bas för bear · anteckning.
+- **Tioårsserien blandade USD och MUSD** (CAGR blev -99 %) · XBRL ger hela dollar, pressmeddelandet miljoner · normalisera enheten vid inläsning och rimlighetskolla CAGR mot årstillväxten · anteckning.

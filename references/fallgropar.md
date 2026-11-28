@@ -61,3 +61,6 @@ Gå igenom listan före steg 3 och igen i granskningen.
 ## Tillagt efter ett paketeringsbolag i investeringsvåg (2026-11)
 41. **Kundförskott och förutbetald kapacitet.** Förskott från kunder ligger som kontraktsskuld utanför nettoskulden och blir intäkt utan kassa vid leverans. Visa EV och scenarier med och utan avdrag för återstående förskott, och skriv att villkoren sällan är offentliga.
 42. **Investeringsvåg.** När capex ligger långt över historiskt snitt är EV/EBITDA missvisande: räkna fram skulden till scenarioåret (capex, stöd, förskott, kassaflöde) och visa fritt kassaflöde för perioden.
+
+## Tillagt efter ett utrustningsbolag (2026-11)
+43. **53-veckorsår.** Räkna dagar mellan räkenskapsårens slutdatum. Har året 53 veckor: ta reda på vilket kvartal som får 14 veckor (äldre 10-K för förra 53-veckorsåret) och räkna om guidningen till 13 veckor innan den jämförs med kvartalet före. Säg både rå och veckojusterad siffra.
